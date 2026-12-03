@@ -22,7 +22,7 @@ Cada pessoa tem `id`, `name` (primeiro e segundo nome), `fullName`, `role`, `ima
 
 Cada rede aceita uma URL completa ou `null`. Um link ausente abre **Contato em breve** com o texto “Este canal de contato ainda não está disponível. Volte em breve para falar com a equipe da Turing.” e o botão **Entendi**. Os perfis enviados nas capturas do formulário e o GitHub/LinkedIn de Francisco estão preenchidos; não use os perfis da empresa como se fossem perfis pessoais.
 
-`getSocialHref`, em `lib/social-links.js`, também aceita usuários como `Kairo30ms`, `@anaps_2` e endereços sem `https://`. Remove os parâmetros de compartilhamento, transforma um repositório GitHub no perfil da respectiva conta e rejeita URLs de outra rede ou páginas genéricas como `linkedin.com/home`. Respostas como “Não tenho” ou “Desativado no momento” devem permanecer `null` no cadastro. Os perfis de Lucas não foram importados porque ele não consta na lista de membros solicitada.
+`getSocialHref`, em `lib/social-links.js`, também aceita usuários como `Kairo30ms`, `@usuario` e endereços sem `https://`. Remove os parâmetros de compartilhamento, transforma um repositório GitHub no perfil da respectiva conta e rejeita URLs de outra rede ou páginas genéricas como `linkedin.com/home`. Respostas como “Não tenho” ou “Desativado no momento” devem permanecer `null` no cadastro. Os perfis de Lucas não foram importados porque ele não consta na lista de membros solicitada.
 
 ## Fluxo da candidatura
 

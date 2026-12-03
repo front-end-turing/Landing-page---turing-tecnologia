@@ -2,7 +2,7 @@
 
 ## Versões usadas na página
 
-O site usa as cópias WebP em `public/images/optimized/membros` e `public/images/optimized/projetos`. As 17 fotos e as duas logos do portfólio somam aproximadamente **369 KB**, contra **10,65 MB** dos arquivos de origem (96,5% de redução). As marcas da Turing continuam usando seus PNGs originais com transparência.
+O site usa as cópias WebP em `public/images/optimized/membros` e `public/images/optimized/projetos`. As 16 fotos e as duas logos do portfólio somam aproximadamente **350 KB**, contra **10,65 MB** dos arquivos de origem (96,5% de redução). As marcas da Turing continuam usando seus PNGs originais com transparência.
 
 As fotos têm até 512 pixels no lado maior, sem ampliação, com qualidade WebP 84. A foto de Aristides tem 768 pixels e qualidade 85 para manter a nitidez no enquadramento com zoom. A orientação EXIF foi aplicada aos pixels antes de exportar; os enquadramentos continuam no CSS. A SOMA usa 960 × 320 pixels com qualidade 90; o COVOL usa compressão sem perdas, nos 256 × 112 pixels originais.
 
@@ -10,7 +10,7 @@ O carrossel antecipa as fotos visíveis, as duas seguintes e a anterior. As dema
 
 ## Equipe
 
-As 17 fotos publicadas ficam em `public/images/optimized/membros`. Os originais foram retirados do projeto porque eram publicados sem uso e alguns tinham metadados EXIF com localização (GPS); eles continuam no pacote `.zip` original e devem ser guardados fora do repositório. As 14 fotos da pasta de respostas do formulário foram associadas pelos nomes dos arquivos; Pedro Augusto, Francisco e Wellington usam os anexos enviados na conversa. Os enquadramentos ficam em `photoFocus`, no cadastro `lib/team-data.js`, sem recortar ou modificar os arquivos.
+As 16 fotos publicadas ficam em `public/images/optimized/membros`. Os originais foram retirados do projeto porque eram publicados sem uso e alguns tinham metadados EXIF com localização (GPS); eles continuam no pacote `.zip` original e devem ser guardados fora do repositório. As 13 fotos da pasta de respostas do formulário foram associadas pelos nomes dos arquivos; Pedro Augusto, Francisco e Wellington usam os anexos enviados na conversa. Os enquadramentos ficam em `photoFocus`, no cadastro `lib/team-data.js`, sem recortar ou modificar os arquivos.
 
 ## Portfólio
 
